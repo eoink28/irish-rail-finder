@@ -1,0 +1,1079 @@
+/* Layout: map on top and tools below on phones, tools on the left on desktop */
+
+/* Overpass is based on road sign lettering, so it suits a transport map */
+@font-face {
+  font-family: "Overpass";
+  src: url("../vendor/fonts/overpass-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Overpass";
+  src: url("../vendor/fonts/overpass-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Overpass";
+  src: url("../vendor/fonts/overpass-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Overpass";
+  src: url("../vendor/fonts/overpass-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+/* Light theme with the Irish Rail green as the brand colour */
+:root {
+  --base: #f3f5f2;
+  --surface: #ffffff;
+  --paper: #f3f5f2;
+  --raise: #e7ebe8;
+  --rule: #d8ded9;
+  --ink: #17231d;
+  --muted: #5b6862;
+  --rail: #00563f;
+  --rail-hover: #003d2c;
+  --board: #ffffff;
+  --amber: #ffb000;
+  --late: #c8281e;
+  --slight: #9a5b00;
+  --good: #1e7d46;
+  --dart: #15803d;
+  --intercity: #1d4ed8;
+  --enterprise: #7c3aed;
+  --commuter: #ea580c;
+}
+
+/* Each train type sets its colour once. The list rows, type tags and filter
+   chips all read it from --type. */
+.dart {
+  --type: var(--dart);
+}
+
+.intercity {
+  --type: var(--intercity);
+}
+
+.enterprise {
+  --type: var(--enterprise);
+}
+
+.commuter {
+  --type: var(--commuter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: "Overpass", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--base);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+
+/* Top bar */
+
+.topbar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  padding-top: calc(0.65rem + env(safe-area-inset-top));
+  background: var(--rail);
+  color: #fff;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.status {
+  flex: 1;
+  font-size: 0.85rem;
+  text-align: right;
+  opacity: 0.9;
+}
+
+/* About link in the top bar */
+.topbar-link {
+  flex: 0 0 auto;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  background: none;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.install {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+/* Map and panel */
+
+.layout {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+#map {
+  flex: 0 0 45%;
+  min-height: 240px;
+  background: var(--base);
+}
+
+.panel {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface);
+}
+
+.pane {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 0.9rem 1rem 1.2rem;
+}
+
+/* Tabs sit at the top of the panel, right under the map on phones */
+
+.tabs {
+  flex: 0 0 auto;
+  display: flex;
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.tab {
+  flex: 1;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  padding: 0.8rem 0.1rem 0.65rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.tab.active {
+  color: var(--ink);
+  border-bottom-color: var(--rail);
+}
+
+/* Form parts */
+
+label {
+  display: block;
+  margin: 0.9rem 0 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+label:first-child {
+  margin-top: 0;
+}
+
+select,
+input:not([type="range"]) {
+  width: 100%;
+  padding: 0.6rem 0.65rem;
+  border: 1px solid #b9c2bc;
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--rail);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--rail);
+  color: #fff;
+  font-weight: 700;
+}
+
+.primary:hover {
+  background: var(--rail-hover);
+}
+
+.summary {
+  margin: 0.9rem 0 0.4rem;
+  font-weight: 700;
+}
+
+.error {
+  color: var(--late);
+  font-weight: 600;
+}
+
+/* Filter chips */
+
+/* One row of chips that fills the width. On a very narrow phone it scrolls. */
+.chips {
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chip {
+  display: inline-flex;
+  flex: 1 0 auto;
+  justify-content: center;
+  align-items: center;
+  padding: 0.4rem 0.5rem 0.3rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.chip:hover {
+  color: var(--ink);
+}
+
+/* A selected train type gets a border and text in its map colour */
+.chip.active {
+  background: var(--paper);
+  border-color: var(--type);
+  color: var(--type);
+}
+
+/* The All chip has no type colour, so it is filled with the brand green */
+.chip.active[data-type=""] {
+  background: var(--rail);
+  border-color: var(--rail);
+  color: #fff;
+}
+
+/* Top of the live tab: how many trains are running and how punctual they are */
+
+.overview {
+  margin: -0.9rem -1rem 0.9rem;
+  padding: 0.9rem 1rem 0.85rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.headline {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.headline strong {
+  margin-right: 0.15rem;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* One bar split into on time, slightly late and late */
+.punctuality {
+  display: flex;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--rule);
+}
+
+.punctuality span {
+  width: 0;
+  transition: width 0.4s ease;
+}
+
+.punctuality .good,
+.punctuality-key .good {
+  background: var(--good);
+}
+
+.punctuality .slight,
+.punctuality-key .slight {
+  background: #e3a008;
+}
+
+.punctuality .late,
+.punctuality-key .late {
+  background: var(--late);
+}
+
+.punctuality-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.punctuality-key li {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.punctuality-key i {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 2px;
+}
+
+.punctuality-key strong {
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .punctuality span {
+    transition: none;
+  }
+}
+
+/* Key in the bottom corner of the map */
+
+.map-key {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.4rem 0.7rem 0.35rem 0.45rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 1px 4px rgba(23, 35, 29, 0.25);
+  font-family: "Overpass", system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+
+.map-key[hidden] {
+  display: none;
+}
+
+.map-key span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* List of running trains */
+
+.list-title {
+  margin: 1rem 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.train-list,
+.plain-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each row reads like a line of a timetable: start time, route, delay. The
+   bar down the left is the colour of the train type. */
+.train-row {
+  display: grid;
+  grid-template-columns: 3.1rem 1fr auto;
+  gap: 0.05rem 0.6rem;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 0.4rem;
+  padding: 0.55rem 0.7rem 0.5rem 0.6rem;
+  border: 1px solid var(--rule);
+  border-left: 5px solid var(--type);
+  border-radius: 6px;
+  background: var(--surface);
+  text-align: left;
+}
+
+.train-row .time {
+  grid-row: 1 / 3;
+  align-self: start;
+  padding-top: 0.05rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.train-row:hover {
+  border-color: #aab4ad;
+  border-left-color: var(--type);
+  background: var(--raise);
+}
+
+.train-row .route {
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.train-row .where {
+  grid-column: 2 / 4;
+  font-size: 0.82rem;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.train-row .where b {
+  margin-right: 0.45rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Delay labels, used in the list and the popups */
+
+.delay {
+  padding: 0.12rem 0.45rem 0.02rem;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.delay.late {
+  background: #fbe4e2;
+  color: var(--late);
+}
+
+.delay.slight {
+  background: #fdf0d5;
+  color: var(--slight);
+}
+
+.delay.good {
+  background: #e1f2e7;
+  color: var(--good);
+}
+
+/* Delays tab */
+
+.span-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.span-note:empty {
+  display: none;
+}
+
+.scale-title {
+  margin: 1rem 0 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.scale {
+  display: flex;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.scale span {
+  flex: 1;
+  padding: 0.35rem 0 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--ink);
+}
+
+.plain-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.9rem;
+}
+
+.plain-list button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  text-align: left;
+}
+
+.plain-list button:hover {
+  color: var(--rail);
+}
+
+/* Reach results, laid out like a timetable */
+
+.reach-title {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.reach-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.reach-table th {
+  padding: 0 0 0.35rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: left;
+  color: var(--muted);
+}
+
+.reach-table td {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.reach-table th:not(:first-child),
+.reach-table td:not(:first-child) {
+  width: 4.5rem;
+  text-align: right;
+}
+
+.reach-table tbody tr {
+  cursor: pointer;
+}
+
+.reach-table tbody tr:hover td {
+  background: var(--paper);
+}
+
+/* Dot in the same colour as the station on the map */
+.reach-table i {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+}
+
+/* Journey result drawn like a line diagram on a station wall */
+
+.result {
+  margin-top: 1rem;
+}
+
+.result .big {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.result .note {
+  margin: 0.2rem 0 0.8rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.line-diagram {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.line-diagram li {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0 0 0.55rem 1.6rem;
+  font-size: 0.92rem;
+}
+
+/* Rough time from the start, like the minutes column of a timetable */
+.line-diagram .at {
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+/* The line between the stops */
+.line-diagram li::before {
+  content: "";
+  position: absolute;
+  left: 0.45rem;
+  top: 0.55rem;
+  bottom: -0.55rem;
+  width: 4px;
+  background: var(--rail);
+}
+
+.line-diagram li:last-child::before {
+  display: none;
+}
+
+/* The stop itself */
+.line-diagram li::after {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.3rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  border: 2px solid var(--rail);
+  border-radius: 50%;
+  background: var(--surface);
+}
+
+.line-diagram li:first-child,
+.line-diagram li:last-child {
+  font-weight: 800;
+}
+
+.line-diagram li:first-child::after,
+.line-diagram li:last-child::after {
+  background: var(--rail);
+}
+
+/* About */
+
+.about p {
+  margin: 0 0 0.6rem;
+  max-width: 60ch;
+  font-size: 0.92rem;
+}
+
+.about a {
+  color: var(--rail);
+  font-weight: 700;
+}
+
+.about .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.8rem 0;
+}
+
+.about .links a {
+  padding: 0.45rem 0.8rem 0.35rem;
+  border: 1px solid var(--rail);
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.about .links a:hover {
+  background: var(--rail);
+  color: #fff;
+}
+
+.about .credit {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* Timetable tab */
+
+.timetable-title {
+  margin: 1.1rem 0 0;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+/* Popups */
+
+.leaflet-popup-content-wrapper {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 0;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 3px 14px rgba(23, 35, 29, 0.25);
+}
+
+.leaflet-popup-tip {
+  background: var(--surface);
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  font-family: "Overpass", system-ui, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  top: 6px;
+  right: 6px;
+  color: var(--muted);
+}
+
+.leaflet-container a.leaflet-popup-close-button:hover {
+  color: var(--ink);
+}
+
+/* Map controls and tooltips */
+
+.leaflet-container {
+  background: var(--base);
+  font-family: "Overpass", system-ui, sans-serif;
+}
+
+.leaflet-bar a {
+  border-bottom-color: var(--rule);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.leaflet-bar a:hover {
+  background: var(--raise);
+}
+
+/* Same selector as Leaflet's own rule, so this one wins */
+.leaflet-touch .leaflet-bar {
+  border: 1px solid var(--rule);
+}
+
+.leaflet-container .leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--muted);
+}
+
+.leaflet-control-attribution a {
+  color: var(--rail);
+}
+
+.leaflet-tooltip {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 4px rgba(23, 35, 29, 0.25);
+}
+
+.leaflet-tooltip-top::before {
+  border-top-color: var(--surface);
+}
+
+.leaflet-tooltip-bottom::before {
+  border-bottom-color: var(--surface);
+}
+
+.leaflet-tooltip-left::before {
+  border-left-color: var(--surface);
+}
+
+.leaflet-tooltip-right::before {
+  border-right-color: var(--surface);
+}
+
+.train-card {
+  padding: 0.8rem 2rem 0.8rem 0.9rem;
+}
+
+.train-card + .train-card {
+  border-top: 1px solid var(--rule);
+}
+
+.train-card .head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.type-tag {
+  padding: 0.1rem 0.45rem 0;
+  border-radius: 4px;
+  background: var(--type);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.train-card .code {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.train-card .route {
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.train-card dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.1rem 0.7rem;
+  margin: 0.45rem 0 0;
+  font-size: 0.85rem;
+}
+
+.train-card dt {
+  color: var(--muted);
+}
+
+.train-card dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Station popup with a departure board in the style of the ones on platforms */
+
+.station-body {
+  padding: 0.8rem 0.9rem 0.9rem;
+}
+
+.station-card h3 {
+  margin: 0 1.5rem 0.1rem 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.station-card .tags {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* Photo of the station from Wikipedia, with the credit on top of it */
+.station-photo {
+  position: relative;
+}
+
+.station-photo img {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.station-photo a {
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  padding: 0.1rem 0.4rem 0;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--board) 80%, transparent);
+  color: var(--rail);
+  font-size: 0.7rem;
+  text-decoration: none;
+}
+
+.board {
+  border: 1px solid var(--rule);
+  margin: 0.7rem 0;
+  padding: 0.5rem 0.6rem;
+  border-radius: 6px;
+  background: var(--board);
+  color: var(--rail);
+  font-variant-numeric: tabular-nums;
+}
+
+.timetable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.timetable th {
+  padding-bottom: 0.25rem;
+  font-weight: 600;
+  text-align: left;
+  opacity: 0.7;
+}
+
+.timetable td {
+  padding: 0.3rem 0.4rem 0.3rem 0;
+  vertical-align: top;
+  border-top: 1px solid color-mix(in srgb, var(--rail) 18%, transparent);
+}
+
+.timetable .due {
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.timetable .to {
+  display: block;
+  font-weight: 700;
+}
+
+.timetable .from {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.timetable td:last-child,
+.timetable th:last-child {
+  padding-right: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.board .board-late {
+  display: block;
+  color: var(--late);
+  font-weight: 700;
+}
+
+/* Trains running now can be clicked to find them on the map */
+.timetable .on-map {
+  cursor: pointer;
+}
+
+.timetable .on-map:hover td {
+  background: color-mix(in srgb, var(--rail) 12%, transparent);
+}
+
+.map-tag {
+  display: inline-block;
+  margin-top: 0.2rem;
+  padding: 0.05rem 0.35rem 0;
+  border: 1px solid var(--rail);
+  border-radius: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.board .board-empty {
+  margin: 0.1rem 0;
+  font-size: 0.82rem;
+}
+
+.station-card .actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.station-card .actions button {
+  flex: 1;
+  padding: 0.4rem 0.3rem 0.3rem;
+  border: 1px solid var(--rail);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.station-card .actions button:hover {
+  background: var(--rail);
+}
+
+/* Train markers on the map */
+.train-icon {
+  background: none;
+  border: 0;
+}
+
+/* Phones. The map is short, so the photo is smaller, a long station popup
+   scrolls and the key is one short row. */
+@media (max-width: 899px) {
+  .station-card {
+    max-height: 310px;
+    overflow-y: auto;
+  }
+
+  .station-photo img {
+    height: 96px;
+  }
+
+  .map-key {
+    flex-direction: row;
+    gap: 0.6rem;
+    font-size: 0.72rem;
+  }
+}
+
+@media (min-width: 900px) {
+  body {
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+  }
+
+  #map {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 0;
+  }
+
+  .panel {
+    grid-column: 1;
+    grid-row: 1;
+    border-right: 1px solid var(--rule);
+  }
+}

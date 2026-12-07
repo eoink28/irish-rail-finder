@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfObjTrainMovements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>DGHDA</LocationCode>
+    <LocationFullName>Drogheda</LocationFullName>
+    <LocationOrder>1</LocationOrder>
+    <LocationType>O</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>00:00:00</ScheduledArrival>
+    <ScheduledDeparture>14:45:00</ScheduledDeparture>
+    <ExpectedArrival>00:00:00</ExpectedArrival>
+    <ExpectedDeparture>14:45:00</ExpectedDeparture>
+    <Arrival>14:14:12</Arrival>
+    <Departure>14:46:12</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LTOWN</LocationCode>
+    <LocationFullName>Laytown</LocationFullName>
+    <LocationOrder>2</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>14:51:00</ScheduledArrival>
+    <ScheduledDeparture>14:51:30</ScheduledDeparture>
+    <ExpectedArrival>14:52:12</ExpectedArrival>
+    <ExpectedDeparture>14:52:30</ExpectedDeparture>
+    <Arrival>14:52:00</Arrival>
+    <Departure>14:54:36</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>MSNEY</LocationCode>
+    <LocationFullName>Mosney</LocationFullName>
+    <LocationOrder>3</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>14:54:00</ScheduledArrival>
+    <ScheduledDeparture>14:54:00</ScheduledDeparture>
+    <ExpectedArrival>14:57:06</ExpectedArrival>
+    <ExpectedDeparture>14:55:06</ExpectedDeparture>
+    <Arrival>14:55:06</Arrival>
+    <Departure>14:55:18</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>GSTON</LocationCode>
+    <LocationFullName>Gormanston</LocationFullName>
+    <LocationOrder>4</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>14:56:00</ScheduledArrival>
+    <ScheduledDeparture>14:56:30</ScheduledDeparture>
+    <ExpectedArrival>14:57:18</ExpectedArrival>
+    <ExpectedDeparture>14:57:18</ExpectedDeparture>
+    <Arrival>14:56:48</Arrival>
+    <Departure>14:59:18</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>BBRGN</LocationCode>
+    <LocationFullName>Balbriggan</LocationFullName>
+    <LocationOrder>5</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:00:30</ScheduledArrival>
+    <ScheduledDeparture>15:01:00</ScheduledDeparture>
+    <ExpectedArrival>15:03:18</ExpectedArrival>
+    <ExpectedDeparture>15:01:24</ExpectedDeparture>
+    <Arrival>15:00:54</Arrival>
+    <Departure>15:02:54</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>SKRES</LocationCode>
+    <LocationFullName>Skerries</LocationFullName>
+    <LocationOrder>6</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:06:30</ScheduledArrival>
+    <ScheduledDeparture>15:07:00</ScheduledDeparture>
+    <ExpectedArrival>15:08:24</ExpectedArrival>
+    <ExpectedDeparture>15:07:42</ExpectedDeparture>
+    <Arrival>15:07:12</Arrival>
+    <Departure>15:08:54</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>RLUSK</LocationCode>
+    <LocationFullName>Rush and Lusk</LocationFullName>
+    <LocationOrder>7</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:12:30</ScheduledArrival>
+    <ScheduledDeparture>15:13:00</ScheduledDeparture>
+    <ExpectedArrival>15:14:24</ExpectedArrival>
+    <ExpectedDeparture>15:12:42</ExpectedDeparture>
+    <Arrival>15:12:12</Arrival>
+    <Departure>15:13:30</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>DBATE</LocationCode>
+    <LocationFullName>Donabate</LocationFullName>
+    <LocationOrder>8</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:16:30</ScheduledArrival>
+    <ScheduledDeparture>15:17:00</ScheduledDeparture>
+    <ExpectedArrival>15:17:00</ExpectedArrival>
+    <ExpectedDeparture>15:17:42</ExpectedDeparture>
+    <Arrival>15:17:12</Arrival>
+    <Departure>15:20:00</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>C</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>MHIDE</LocationCode>
+    <LocationFullName>Malahide</LocationFullName>
+    <LocationOrder>9</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:22:00</ScheduledArrival>
+    <ScheduledDeparture>15:23:00</ScheduledDeparture>
+    <ExpectedArrival>15:25:00</ExpectedArrival>
+    <ExpectedDeparture>15:26:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>N</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PMNCK</LocationCode>
+    <LocationFullName>Portmarnock</LocationFullName>
+    <LocationOrder>10</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:26:30</ScheduledArrival>
+    <ScheduledDeparture>15:27:00</ScheduledDeparture>
+    <ExpectedArrival>15:29:30</ExpectedArrival>
+    <ExpectedDeparture>15:30:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>GRGRD</LocationCode>
+    <LocationFullName>Clongriffin</LocationFullName>
+    <LocationOrder>11</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:29:30</ScheduledArrival>
+    <ScheduledDeparture>15:30:00</ScheduledDeparture>
+    <ExpectedArrival>15:32:30</ExpectedArrival>
+    <ExpectedDeparture>15:33:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HWTHJ</LocationCode>
+    <LocationFullName>Howth Junction</LocationFullName>
+    <LocationOrder>12</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:32:30</ScheduledArrival>
+    <ScheduledDeparture>15:33:00</ScheduledDeparture>
+    <ExpectedArrival>15:35:30</ExpectedArrival>
+    <ExpectedDeparture>15:36:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>KBRCK</LocationCode>
+    <LocationFullName>Kilbarrack</LocationFullName>
+    <LocationOrder>13</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:34:30</ScheduledArrival>
+    <ScheduledDeparture>15:34:30</ScheduledDeparture>
+    <ExpectedArrival>15:37:30</ExpectedArrival>
+    <ExpectedDeparture>15:37:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>RAHNY</LocationCode>
+    <LocationFullName>Raheny</LocationFullName>
+    <LocationOrder>14</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:35:30</ScheduledArrival>
+    <ScheduledDeparture>15:35:30</ScheduledDeparture>
+    <ExpectedArrival>15:38:30</ExpectedArrival>
+    <ExpectedDeparture>15:38:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HTOWN</LocationCode>
+    <LocationFullName>Harmonstown</LocationFullName>
+    <LocationOrder>15</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:37:00</ScheduledArrival>
+    <ScheduledDeparture>15:37:00</ScheduledDeparture>
+    <ExpectedArrival>15:40:00</ExpectedArrival>
+    <ExpectedDeparture>15:40:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>KLSTR</LocationCode>
+    <LocationFullName>Killester</LocationFullName>
+    <LocationOrder>16</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:38:30</ScheduledArrival>
+    <ScheduledDeparture>15:38:30</ScheduledDeparture>
+    <ExpectedArrival>15:41:30</ExpectedArrival>
+    <ExpectedDeparture>15:41:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CTARF</LocationCode>
+    <LocationFullName>Clontarf Road</LocationFullName>
+    <LocationOrder>17</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:41:00</ScheduledArrival>
+    <ScheduledDeparture>15:41:00</ScheduledDeparture>
+    <ExpectedArrival>15:44:00</ExpectedArrival>
+    <ExpectedDeparture>15:44:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>EWALL</LocationCode>
+    <LocationFullName />
+    <LocationOrder>18</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:42:00</ScheduledArrival>
+    <ScheduledDeparture>15:42:00</ScheduledDeparture>
+    <ExpectedArrival>15:45:00</ExpectedArrival>
+    <ExpectedDeparture>15:45:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>SUBJN</LocationCode>
+    <LocationFullName />
+    <LocationOrder>19</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:43:00</ScheduledArrival>
+    <ScheduledDeparture>15:43:00</ScheduledDeparture>
+    <ExpectedArrival>15:46:00</ExpectedArrival>
+    <ExpectedDeparture>15:46:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P714 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CNLLY</LocationCode>
+    <LocationFullName>Dublin Connolly</LocationFullName>
+    <LocationOrder>20</LocationOrder>
+    <LocationType>D</LocationType>
+    <TrainOrigin>Drogheda</TrainOrigin>
+    <TrainDestination>Dublin Connolly</TrainDestination>
+    <ScheduledArrival>15:45:00</ScheduledArrival>
+    <ScheduledDeparture>00:00:00</ScheduledDeparture>
+    <ExpectedArrival>15:48:00</ExpectedArrival>
+    <ExpectedDeparture>00:00:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+</ArrayOfObjTrainMovements>

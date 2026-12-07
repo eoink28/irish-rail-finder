@@ -1,0 +1,73 @@
+# The setup used on the Azure server.
+# Run it with: docker compose -f docker-compose.prod.yml up -d --build
+services:
+  # The database, PostgreSQL with PostGIS added. No port is opened to the internet.
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - rail_net
+
+  # Django on gunicorn. Only Caddy can reach it, on port 8000 inside the network.
+  web:
+    build: .
+    env_file: .env
+    # Gathers the static files, creates the tables, then starts gunicorn
+    command: >
+      sh -c "python manage.py collectstatic --noinput
+      && python manage.py migrate --noinput
+      && gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3"
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - rail_net
+
+  # Saves the position and delay of every train once a minute, for the delays map
+  collector:
+    build: .
+    env_file: .env
+    command: python manage.py collect_trains
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - rail_net
+
+  # Caddy gets a free https certificate and passes requests on to Django
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      # Keeps the certificate when the container restarts
+      - caddy_data:/data
+    depends_on:
+      - web
+    networks:
+      - rail_net
+
+volumes:
+  postgres_data:
+  caddy_data:
+
+networks:
+  rail_net:

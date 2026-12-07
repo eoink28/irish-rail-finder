@@ -1,0 +1,64 @@
+services:
+  # The database, PostgreSQL with PostGIS added
+  db:
+    image: postgis/postgis:16-3.4
+    # Needed so it runs on an M series Mac
+    platform: linux/amd64
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      # Keeps the data when the container restarts
+      - postgres_data:/var/lib/postgresql/data
+    # Checks the database is ready before Django starts
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - rail_net
+
+  # The Django app, built from the Dockerfile
+  web:
+    build: .
+    env_file: .env
+    # Creates the tables on start, then runs the Django server
+    command: sh -c "python manage.py migrate --noinput && python manage.py runserver 0.0.0.0:8000"
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      # Lets code changes show up without rebuilding
+      - .:/app
+    # Waits for the database to be healthy
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - rail_net
+
+  # Saves the position and delay of every train once a minute, for the delays map
+  collector:
+    build: .
+    env_file: .env
+    command: python manage.py collect_trains
+    restart: unless-stopped
+    volumes:
+      - .:/app
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - rail_net
+
+# A private network the three containers share
+networks:
+  rail_net:
+    driver: bridge
+
+# Named storage that survives restarts
+volumes:
+  postgres_data:

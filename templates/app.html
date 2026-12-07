@@ -1,0 +1,155 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Live Irish Rail trains, delays along the track and a journey planner.">
+  <title>Irish Rail Finder</title>
+
+  <!-- Makes the site installable as an app -->
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#00563f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Rail Finder">
+  <link rel="apple-touch-icon" href="{% static 'icons/icon-192.png' %}">
+  <link rel="icon" href="{% static 'icons/icon-192.png' %}">
+
+  <link rel="stylesheet" href="{% static 'vendor/leaflet/leaflet.css' %}">
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+
+  <header class="topbar">
+    <span class="brand">Irish Rail Finder</span>
+    <span id="status" class="status" role="status" aria-live="polite"></span>
+    <button type="button" id="about-btn" class="topbar-link">About</button>
+    <button type="button" id="install-btn" class="install" hidden>Install app</button>
+  </header>
+
+  <main class="layout">
+    <div id="map" aria-label="Map of the Irish rail network"></div>
+
+    <section class="panel" aria-label="Map tools">
+
+      <nav class="tabs" aria-label="Sections">
+        <button type="button" class="tab active" data-pane="live">Live</button>
+        <button type="button" class="tab" data-pane="timetable">Timetable</button>
+        <button type="button" class="tab" data-pane="journey">Journey</button>
+        <button type="button" class="tab" data-pane="reach">Reach</button>
+        <button type="button" class="tab" data-pane="delays">Delays</button>
+      </nav>
+
+      <!-- 1. Live trains -->
+      <div class="pane" id="pane-live">
+        <div class="overview">
+          <p class="headline"><strong id="stat-running">0</strong> trains running now</p>
+          <div class="punctuality" id="punctuality" aria-hidden="true">
+            <span class="good"></span><span class="slight"></span><span class="late"></span>
+          </div>
+          <ul class="punctuality-key">
+            <li><i class="good"></i><strong id="stat-good">0</strong> on time or early</li>
+            <li><i class="slight"></i><strong id="stat-slight">0</strong> 1 to 4 min late</li>
+            <li><i class="late"></i><strong id="stat-late">0</strong> 5+ min late</li>
+          </ul>
+        </div>
+
+        <div class="chips" id="live-filter" role="group" aria-label="Train type">
+          <button type="button" class="chip active" data-type="">All</button>
+          <button type="button" class="chip dart" data-type="dart">DART</button>
+          <button type="button" class="chip intercity" data-type="intercity">Intercity</button>
+          <button type="button" class="chip enterprise" data-type="enterprise">Enterprise</button>
+          <button type="button" class="chip commuter" data-type="commuter">Commuter</button>
+        </div>
+
+        <p id="live-summary" class="list-title">Loading trains...</p>
+        <ul id="train-list" class="train-list"></ul>
+      </div>
+
+      <!-- 2. Timetable for one station -->
+      <div class="pane" id="pane-timetable" hidden>
+        <label for="timetable-station">Station</label>
+        <input id="timetable-station" list="station-names" placeholder="Station name" autocomplete="off">
+        <button type="button" id="timetable-go" class="primary">Show next trains</button>
+        <div id="timetable-result" class="result"></div>
+      </div>
+
+      <!-- 5. Delays along the track -->
+      <div class="pane" id="pane-delays" hidden>
+        <div class="row">
+          <div>
+            <label for="heat-hours">Time window</label>
+            <select id="heat-hours">
+              <option value="0.5">Last 30 minutes</option>
+              <option value="2" selected>Last 2 hours</option>
+              <option value="6">Last 6 hours</option>
+              <option value="24">Last 24 hours</option>
+              <option value="168">Last 7 days</option>
+            </select>
+          </div>
+          <div>
+            <label for="heat-type">Trains</label>
+            <select id="heat-type">
+              <option value="">All trains</option>
+              <option value="dart">DART</option>
+              <option value="intercity">Intercity</option>
+              <option value="enterprise">Enterprise</option>
+              <option value="commuter">Commuter</option>
+            </select>
+          </div>
+        </div>
+        <p class="scale-title">Average minutes late</p>
+        <div class="scale" aria-hidden="true">
+          <span style="background:#22c55e">Early</span>
+          <span style="background:#a3e635">0 to 2</span>
+          <span style="background:#facc15">2 to 5</span>
+          <span style="background:#fb923c">5 to 10</span>
+          <span style="background:#ef4444">10+</span>
+        </div>
+        <p id="delay-span" class="span-note"></p>
+        <p id="heat-summary" class="summary"></p>
+        <ul id="heat-list" class="plain-list"></ul>
+      </div>
+
+      <!-- 3. Journey planner -->
+      <div class="pane" id="pane-journey" hidden>
+        <label for="journey-from">From</label>
+        <input id="journey-from" list="station-names" placeholder="Station name" autocomplete="off">
+        <label for="journey-to">To</label>
+        <input id="journey-to" list="station-names" placeholder="Station name" autocomplete="off">
+        <button type="button" id="journey-go" class="primary">Plan journey</button>
+        <div id="journey-result" class="result"></div>
+      </div>
+
+      <!-- 4. Reachable area -->
+      <div class="pane" id="pane-reach" hidden>
+        <label for="reach-station">From</label>
+        <input id="reach-station" list="station-names" placeholder="Station name" autocomplete="off">
+        <label for="reach-km">Distance along the track <strong id="reach-km-value">100 km</strong></label>
+        <input id="reach-km" type="range" min="10" max="300" step="10" value="100">
+        <button type="button" id="reach-go" class="primary">Show stations in reach</button>
+        <div id="reach-result" class="result"></div>
+      </div>
+
+      <!-- About, opened from the top bar -->
+      <div class="pane about" id="pane-about" hidden>
+        <p>
+          Trains, stations and departures come live from the
+          <a href="http://api.irishrail.ie/realtime/" target="_blank" rel="noopener">Irish Rail Realtime API</a>.
+        </p>
+        <div class="links">
+          <a href="https://www.irishrail.ie" target="_blank" rel="noopener">irishrail.ie</a>
+          <a href="https://x.com/irishrail" target="_blank" rel="noopener">@irishrail on X</a>
+        </div>
+        <p class="credit">
+          Map from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.
+        </p>
+      </div>
+
+      <datalist id="station-names"></datalist>
+    </section>
+  </main>
+
+  <script src="{% static 'vendor/leaflet/leaflet.js' %}"></script>
+  <script src="{% static 'js/app.js' %}"></script>
+</body>
+</html>

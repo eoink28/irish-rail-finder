@@ -1,0 +1,4 @@
+# SITE_ADDRESS comes from .env, for example irishrailfinder.swedencentral.cloudapp.azure.com
+{$SITE_ADDRESS} {
+	reverse_proxy web:8000
+}

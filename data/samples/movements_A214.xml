@@ -1,0 +1,839 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfObjTrainMovements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HSTON</LocationCode>
+    <LocationFullName>Dublin Heuston</LocationFullName>
+    <LocationOrder>1</LocationOrder>
+    <LocationType>O</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>00:00:00</ScheduledArrival>
+    <ScheduledDeparture>13:00:00</ScheduledDeparture>
+    <ExpectedArrival>00:00:00</ExpectedArrival>
+    <ExpectedDeparture>13:00:00</ExpectedDeparture>
+    <Arrival />
+    <Departure>13:00:00</Departure>
+    <AutoArrival />
+    <AutoDepart>0</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>IBJCT</LocationCode>
+    <LocationFullName>Islandbridge Junction</LocationFullName>
+    <LocationOrder>2</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:02:30</ScheduledArrival>
+    <ScheduledDeparture>13:02:30</ScheduledDeparture>
+    <ExpectedArrival>13:02:30</ExpectedArrival>
+    <ExpectedDeparture>13:02:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>ICADV</LocationCode>
+    <LocationFullName>Inchicore Advance Starter</LocationFullName>
+    <LocationOrder>3</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:05:00</ScheduledArrival>
+    <ScheduledDeparture>13:05:00</ScheduledDeparture>
+    <ExpectedArrival>13:05:00</ExpectedArrival>
+    <ExpectedDeparture>12:55:30</ExpectedDeparture>
+    <Arrival>12:55:30</Arrival>
+    <Departure>13:05:24</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HK101</LocationCode>
+    <LocationFullName>HK101</LocationFullName>
+    <LocationOrder>4</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:05:30</ScheduledArrival>
+    <ScheduledDeparture>13:05:30</ScheduledDeparture>
+    <ExpectedArrival>13:05:54</ExpectedArrival>
+    <ExpectedDeparture>13:05:54</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PWESF</LocationCode>
+    <LocationFullName>Park West and Cherry Orchard</LocationFullName>
+    <LocationOrder>5</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:07:00</ScheduledArrival>
+    <ScheduledDeparture>13:07:00</ScheduledDeparture>
+    <ExpectedArrival>13:07:24</ExpectedArrival>
+    <ExpectedDeparture>13:07:18</ExpectedDeparture>
+    <Arrival>13:07:18</Arrival>
+    <Departure>13:07:48</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CLONF</LocationCode>
+    <LocationFullName>Clondalkin</LocationFullName>
+    <LocationOrder>6</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:08:00</ScheduledArrival>
+    <ScheduledDeparture>13:08:00</ScheduledDeparture>
+    <ExpectedArrival>13:08:48</ExpectedArrival>
+    <ExpectedDeparture>13:08:06</ExpectedDeparture>
+    <Arrival>13:08:06</Arrival>
+    <Departure>13:08:48</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>KISHF</LocationCode>
+    <LocationFullName>Kishoge</LocationFullName>
+    <LocationOrder>7</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:09:00</ScheduledArrival>
+    <ScheduledDeparture>13:09:00</ScheduledDeparture>
+    <ExpectedArrival>13:09:48</ExpectedArrival>
+    <ExpectedDeparture>13:09:18</ExpectedDeparture>
+    <Arrival>13:09:18</Arrival>
+    <Departure>13:09:30</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>ADAMF</LocationCode>
+    <LocationFullName>Adamstown</LocationFullName>
+    <LocationOrder>8</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:10:30</ScheduledArrival>
+    <ScheduledDeparture>13:10:30</ScheduledDeparture>
+    <ExpectedArrival>13:11:00</ExpectedArrival>
+    <ExpectedDeparture>13:10:30</ExpectedDeparture>
+    <Arrival>13:10:30</Arrival>
+    <Departure>13:10:42</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HAZEF</LocationCode>
+    <LocationFullName>Hazelhatch</LocationFullName>
+    <LocationOrder>9</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:12:00</ScheduledArrival>
+    <ScheduledDeparture>13:12:00</ScheduledDeparture>
+    <ExpectedArrival>13:12:12</ExpectedArrival>
+    <ExpectedDeparture>13:12:12</ExpectedDeparture>
+    <Arrival>13:12:12</Arrival>
+    <Departure>13:12:24</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HK151</LocationCode>
+    <LocationFullName>HK151</LocationFullName>
+    <LocationOrder>10</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:12:30</ScheduledArrival>
+    <ScheduledDeparture>13:12:30</ScheduledDeparture>
+    <ExpectedArrival>13:12:54</ExpectedArrival>
+    <ExpectedDeparture>13:12:54</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HK157</LocationCode>
+    <LocationFullName>HK157</LocationFullName>
+    <LocationOrder>11</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:15:00</ScheduledArrival>
+    <ScheduledDeparture>13:15:00</ScheduledDeparture>
+    <ExpectedArrival>13:15:24</ExpectedArrival>
+    <ExpectedDeparture>13:15:24</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>SALNS</LocationCode>
+    <LocationFullName>Sallins</LocationFullName>
+    <LocationOrder>12</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:17:00</ScheduledArrival>
+    <ScheduledDeparture>13:17:00</ScheduledDeparture>
+    <ExpectedArrival>13:17:24</ExpectedArrival>
+    <ExpectedDeparture>13:17:12</ExpectedDeparture>
+    <Arrival>13:17:12</Arrival>
+    <Departure>13:17:36</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>HK177</LocationCode>
+    <LocationFullName>HK177</LocationFullName>
+    <LocationOrder>13</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:19:30</ScheduledArrival>
+    <ScheduledDeparture>13:19:30</ScheduledDeparture>
+    <ExpectedArrival>13:20:06</ExpectedArrival>
+    <ExpectedDeparture>13:20:06</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>NBRGE</LocationCode>
+    <LocationFullName>Newbridge</LocationFullName>
+    <LocationOrder>14</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:22:00</ScheduledArrival>
+    <ScheduledDeparture>13:22:00</ScheduledDeparture>
+    <ExpectedArrival>13:22:36</ExpectedArrival>
+    <ExpectedDeparture>13:22:12</ExpectedDeparture>
+    <Arrival>13:22:12</Arrival>
+    <Departure>13:22:18</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CURAH</LocationCode>
+    <LocationFullName>Curragh</LocationFullName>
+    <LocationOrder>15</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:23:30</ScheduledArrival>
+    <ScheduledDeparture>13:23:30</ScheduledDeparture>
+    <ExpectedArrival>13:23:48</ExpectedArrival>
+    <ExpectedDeparture>13:23:48</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>KDARE</LocationCode>
+    <LocationFullName>Kildare</LocationFullName>
+    <LocationOrder>16</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:25:00</ScheduledArrival>
+    <ScheduledDeparture>13:25:00</ScheduledDeparture>
+    <ExpectedArrival>13:25:18</ExpectedArrival>
+    <ExpectedDeparture>13:25:30</ExpectedDeparture>
+    <Arrival>13:25:30</Arrival>
+    <Departure>13:25:42</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CHVLJ</LocationCode>
+    <LocationFullName>Cherryville Junction</LocationFullName>
+    <LocationOrder>17</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:26:30</ScheduledArrival>
+    <ScheduledDeparture>13:26:30</ScheduledDeparture>
+    <ExpectedArrival>13:27:12</ExpectedArrival>
+    <ExpectedDeparture>13:27:06</ExpectedDeparture>
+    <Arrival>13:27:06</Arrival>
+    <Departure>13:27:12</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>MONVN</LocationCode>
+    <LocationFullName>Monasterevin</LocationFullName>
+    <LocationOrder>18</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:29:00</ScheduledArrival>
+    <ScheduledDeparture>13:29:00</ScheduledDeparture>
+    <ExpectedArrival>13:29:42</ExpectedArrival>
+    <ExpectedDeparture>13:27:54</ExpectedDeparture>
+    <Arrival>13:27:54</Arrival>
+    <Departure>13:30:24</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PTRTN</LocationCode>
+    <LocationFullName>Portarlington</LocationFullName>
+    <LocationOrder>19</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:32:30</ScheduledArrival>
+    <ScheduledDeparture>13:32:30</ScheduledDeparture>
+    <ExpectedArrival>13:33:54</ExpectedArrival>
+    <ExpectedDeparture>13:33:06</ExpectedDeparture>
+    <Arrival>13:33:06</Arrival>
+    <Departure>13:33:12</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CY112</LocationCode>
+    <LocationFullName>CY112</LocationFullName>
+    <LocationOrder>20</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:36:30</ScheduledArrival>
+    <ScheduledDeparture>13:36:30</ScheduledDeparture>
+    <ExpectedArrival>13:37:12</ExpectedArrival>
+    <ExpectedDeparture>13:37:12</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PTLSE</LocationCode>
+    <LocationFullName>Portlaoise</LocationFullName>
+    <LocationOrder>21</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:41:30</ScheduledArrival>
+    <ScheduledDeparture>13:41:30</ScheduledDeparture>
+    <ExpectedArrival>13:42:12</ExpectedArrival>
+    <ExpectedDeparture>13:39:30</ExpectedDeparture>
+    <Arrival>13:39:30</Arrival>
+    <Departure>13:39:36</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PL277</LocationCode>
+    <LocationFullName />
+    <LocationOrder>22</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:42:30</ScheduledArrival>
+    <ScheduledDeparture>13:42:30</ScheduledDeparture>
+    <ExpectedArrival>13:40:36</ExpectedArrival>
+    <ExpectedDeparture>13:40:36</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PL104</LocationCode>
+    <LocationFullName>PL104</LocationFullName>
+    <LocationOrder>23</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:45:30</ScheduledArrival>
+    <ScheduledDeparture>13:45:30</ScheduledDeparture>
+    <ExpectedArrival>13:43:36</ExpectedArrival>
+    <ExpectedDeparture>13:39:42</ExpectedDeparture>
+    <Arrival>13:39:42</Arrival>
+    <Departure>13:39:48</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>PL102</LocationCode>
+    <LocationFullName>PL102</LocationFullName>
+    <LocationOrder>24</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:48:30</ScheduledArrival>
+    <ScheduledDeparture>13:48:30</ScheduledDeparture>
+    <ExpectedArrival>13:42:48</ExpectedArrival>
+    <ExpectedDeparture>13:41:18</ExpectedDeparture>
+    <Arrival>13:41:18</Arrival>
+    <Departure>13:41:24</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>BBRHY</LocationCode>
+    <LocationFullName>Ballybrophy</LocationFullName>
+    <LocationOrder>25</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:51:30</ScheduledArrival>
+    <ScheduledDeparture>13:51:30</ScheduledDeparture>
+    <ExpectedArrival>13:44:24</ExpectedArrival>
+    <ExpectedDeparture>13:50:54</ExpectedDeparture>
+    <Arrival>13:50:54</Arrival>
+    <Departure>13:51:06</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LDUFF</LocationCode>
+    <LocationFullName>Lisduff</LocationFullName>
+    <LocationOrder>26</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:55:30</ScheduledArrival>
+    <ScheduledDeparture>13:55:30</ScheduledDeparture>
+    <ExpectedArrival>13:55:06</ExpectedArrival>
+    <ExpectedDeparture>13:55:06</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>TPMOR</LocationCode>
+    <LocationFullName>Templemore</LocationFullName>
+    <LocationOrder>27</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>13:59:30</ScheduledArrival>
+    <ScheduledDeparture>13:59:30</ScheduledDeparture>
+    <ExpectedArrival>13:59:06</ExpectedArrival>
+    <ExpectedDeparture>14:00:18</ExpectedDeparture>
+    <Arrival>14:00:18</Arrival>
+    <Departure>14:02:24</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>THRLS</LocationCode>
+    <LocationFullName>Thurles</LocationFullName>
+    <LocationOrder>28</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:05:30</ScheduledArrival>
+    <ScheduledDeparture>14:07:30</ScheduledDeparture>
+    <ExpectedArrival>14:08:24</ExpectedArrival>
+    <ExpectedDeparture>14:08:42</ExpectedDeparture>
+    <Arrival>14:06:42</Arrival>
+    <Departure>14:09:30</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>TS462</LocationCode>
+    <LocationFullName>TS462</LocationFullName>
+    <LocationOrder>29</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:12:30</ScheduledArrival>
+    <ScheduledDeparture>14:12:30</ScheduledDeparture>
+    <ExpectedArrival>14:14:30</ExpectedArrival>
+    <ExpectedDeparture>14:14:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>TS460</LocationCode>
+    <LocationFullName>TS460</LocationFullName>
+    <LocationOrder>30</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:16:00</ScheduledArrival>
+    <ScheduledDeparture>14:16:00</ScheduledDeparture>
+    <ExpectedArrival>14:18:00</ExpectedArrival>
+    <ExpectedDeparture>14:18:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LJ458</LocationCode>
+    <LocationFullName>LJ458</LocationFullName>
+    <LocationOrder>31</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:19:00</ScheduledArrival>
+    <ScheduledDeparture>14:19:00</ScheduledDeparture>
+    <ExpectedArrival>14:21:00</ExpectedArrival>
+    <ExpectedDeparture>14:17:36</ExpectedDeparture>
+    <Arrival>14:17:36</Arrival>
+    <Departure>14:21:12</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LJ340</LocationCode>
+    <LocationFullName />
+    <LocationOrder>32</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:22:00</ScheduledArrival>
+    <ScheduledDeparture>14:22:00</ScheduledDeparture>
+    <ExpectedArrival>14:24:12</ExpectedArrival>
+    <ExpectedDeparture>14:24:24</ExpectedDeparture>
+    <Arrival>14:24:24</Arrival>
+    <Departure>14:24:36</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LMRKJ</LocationCode>
+    <LocationFullName>Limerick Junction</LocationFullName>
+    <LocationOrder>33</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:25:00</ScheduledArrival>
+    <ScheduledDeparture>14:25:00</ScheduledDeparture>
+    <ExpectedArrival>14:27:36</ExpectedArrival>
+    <ExpectedDeparture>14:25:24</ExpectedDeparture>
+    <Arrival>14:25:24</Arrival>
+    <Departure>14:25:36</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LJ352</LocationCode>
+    <LocationFullName />
+    <LocationOrder>34</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:26:30</ScheduledArrival>
+    <ScheduledDeparture>14:26:30</ScheduledDeparture>
+    <ExpectedArrival>14:27:06</ExpectedArrival>
+    <ExpectedDeparture>14:27:06</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>LJ896</LocationCode>
+    <LocationFullName>LJ896</LocationFullName>
+    <LocationOrder>35</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:32:30</ScheduledArrival>
+    <ScheduledDeparture>14:32:30</ScheduledDeparture>
+    <ExpectedArrival>14:33:06</ExpectedArrival>
+    <ExpectedDeparture>14:27:36</ExpectedDeparture>
+    <Arrival>14:27:36</Arrival>
+    <Departure>14:33:36</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>RC894</LocationCode>
+    <LocationFullName>RC894</LocationFullName>
+    <LocationOrder>36</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:36:30</ScheduledArrival>
+    <ScheduledDeparture>14:36:30</ScheduledDeparture>
+    <ExpectedArrival>14:37:36</ExpectedArrival>
+    <ExpectedDeparture>14:37:36</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CVILL</LocationCode>
+    <LocationFullName>Charleville</LocationFullName>
+    <LocationOrder>37</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:41:30</ScheduledArrival>
+    <ScheduledDeparture>14:43:30</ScheduledDeparture>
+    <ExpectedArrival>14:42:36</ExpectedArrival>
+    <ExpectedDeparture>14:47:48</ExpectedDeparture>
+    <Arrival>14:45:48</Arrival>
+    <Departure>14:48:12</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>MW858</LocationCode>
+    <LocationFullName>MW858</LocationFullName>
+    <LocationOrder>38</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:51:00</ScheduledArrival>
+    <ScheduledDeparture>14:51:00</ScheduledDeparture>
+    <ExpectedArrival>14:55:42</ExpectedArrival>
+    <ExpectedDeparture>15:00:06</ExpectedDeparture>
+    <Arrival>15:00:06</Arrival>
+    <Departure>15:00:18</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>MLLOW</LocationCode>
+    <LocationFullName>Mallow</LocationFullName>
+    <LocationOrder>39</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>14:57:00</ScheduledArrival>
+    <ScheduledDeparture>14:59:00</ScheduledDeparture>
+    <ExpectedArrival>15:06:18</ExpectedArrival>
+    <ExpectedDeparture>15:03:12</ExpectedDeparture>
+    <Arrival>15:01:12</Arrival>
+    <Departure>15:05:54</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>KRLYJ</LocationCode>
+    <LocationFullName>Killarney Junction</LocationFullName>
+    <LocationOrder>40</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>15:00:30</ScheduledArrival>
+    <ScheduledDeparture>15:00:30</ScheduledDeparture>
+    <ExpectedArrival>15:07:24</ExpectedArrival>
+    <ExpectedDeparture>15:06:24</ExpectedDeparture>
+    <Arrival>15:06:24</Arrival>
+    <Departure>15:07:06</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>C</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>MW808</LocationCode>
+    <LocationFullName>MW808</LocationFullName>
+    <LocationOrder>41</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>15:05:00</ScheduledArrival>
+    <ScheduledDeparture>15:05:00</ScheduledDeparture>
+    <ExpectedArrival>15:11:36</ExpectedArrival>
+    <ExpectedDeparture>15:11:36</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>RP806</LocationCode>
+    <LocationFullName>RP806</LocationFullName>
+    <LocationOrder>42</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>15:10:30</ScheduledArrival>
+    <ScheduledDeparture>15:10:30</ScheduledDeparture>
+    <ExpectedArrival>15:17:06</ExpectedArrival>
+    <ExpectedDeparture>15:17:06</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CK790</LocationCode>
+    <LocationFullName />
+    <LocationOrder>43</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>15:19:00</ScheduledArrival>
+    <ScheduledDeparture>15:19:00</ScheduledDeparture>
+    <ExpectedArrival>15:25:36</ExpectedArrival>
+    <ExpectedDeparture>15:25:36</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>A214 </TrainCode>
+    <TrainDate>06 Dec 2026</TrainDate>
+    <LocationCode>CORK</LocationCode>
+    <LocationFullName>Cork</LocationFullName>
+    <LocationOrder>44</LocationOrder>
+    <LocationType>D</LocationType>
+    <TrainOrigin>Dublin Heuston</TrainOrigin>
+    <TrainDestination>Cork</TrainDestination>
+    <ScheduledArrival>15:28:00</ScheduledArrival>
+    <ScheduledDeparture>00:00:00</ScheduledDeparture>
+    <ExpectedArrival>15:34:36</ExpectedArrival>
+    <ExpectedDeparture>00:00:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>N</StopType>
+  </objTrainMovements>
+</ArrayOfObjTrainMovements>

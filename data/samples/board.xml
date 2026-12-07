@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfObjStationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>D913 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Dublin Connolly</Origin>
+    <Destination>Maynooth</Destination>
+    <Origintime>15:17</Origintime>
+    <Destinationtime>16:01</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>2</Duein>
+    <Late>0</Late>
+    <Exparrival>00:00</Exparrival>
+    <Expdepart>15:17</Expdepart>
+    <Scharrival>00:00</Scharrival>
+    <Schdepart>15:17</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>O</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E910 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Greystones</Origin>
+    <Destination>Howth</Destination>
+    <Origintime>14:20</Origintime>
+    <Destinationtime>15:46</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Arrived Tara Street</Lastlocation>
+    <Duein>4</Duein>
+    <Late>0</Late>
+    <Exparrival>15:18</Exparrival>
+    <Expdepart>15:19</Expdepart>
+    <Scharrival>15:18</Scharrival>
+    <Schdepart>15:19</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E811 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Bray</Origin>
+    <Destination>Malahide</Destination>
+    <Origintime>14:51</Origintime>
+    <Destinationtime>16:06</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Arrived Salthill and Monkstown</Lastlocation>
+    <Duein>26</Duein>
+    <Late>2</Late>
+    <Exparrival>15:40</Exparrival>
+    <Expdepart>15:41</Expdepart>
+    <Scharrival>15:38</Scharrival>
+    <Schdepart>15:39</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>D914 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Dublin Connolly</Origin>
+    <Destination>Maynooth</Destination>
+    <Origintime>15:47</Origintime>
+    <Destinationtime>16:31</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>32</Duein>
+    <Late>0</Late>
+    <Exparrival>00:00</Exparrival>
+    <Expdepart>15:47</Expdepart>
+    <Scharrival>00:00</Scharrival>
+    <Schdepart>15:47</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>O</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E911 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Bray</Origin>
+    <Destination>Howth</Destination>
+    <Origintime>15:11</Origintime>
+    <Destinationtime>16:26</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Arrived Woodbrook</Lastlocation>
+    <Duein>44</Duein>
+    <Late>0</Late>
+    <Exparrival>15:58</Exparrival>
+    <Expdepart>15:59</Expdepart>
+    <Scharrival>15:58</Scharrival>
+    <Schdepart>15:59</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>A910 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Dublin Connolly</Origin>
+    <Destination>Sligo</Destination>
+    <Origintime>16:05</Origintime>
+    <Destinationtime>19:11</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>50</Duein>
+    <Late>0</Late>
+    <Exparrival>00:00</Exparrival>
+    <Expdepart>16:05</Expdepart>
+    <Scharrival>00:00</Scharrival>
+    <Schdepart>16:05</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>ICR</Traintype>
+    <Locationtype>O</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>D814 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Dublin Connolly</Origin>
+    <Destination>Drogheda</Destination>
+    <Origintime>16:10</Origintime>
+    <Destinationtime>17:15</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>55</Duein>
+    <Late>0</Late>
+    <Exparrival>00:00</Exparrival>
+    <Expdepart>16:10</Expdepart>
+    <Scharrival>00:00</Scharrival>
+    <Schdepart>16:10</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>O</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>D915 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Dublin Connolly</Origin>
+    <Destination>Maynooth</Destination>
+    <Origintime>16:17</Origintime>
+    <Destinationtime>17:01</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>62</Duein>
+    <Late>0</Late>
+    <Exparrival>00:00</Exparrival>
+    <Expdepart>16:17</Expdepart>
+    <Scharrival>00:00</Scharrival>
+    <Schdepart>16:17</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>O</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E812 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Greystones</Origin>
+    <Destination>Malahide</Destination>
+    <Origintime>15:20</Origintime>
+    <Destinationtime>16:47</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>65</Duein>
+    <Late>0</Late>
+    <Exparrival>16:19</Exparrival>
+    <Expdepart>16:20</Expdepart>
+    <Scharrival>16:19</Scharrival>
+    <Schdepart>16:20</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E912 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Bray</Origin>
+    <Destination>Howth</Destination>
+    <Origintime>15:51</Origintime>
+    <Destinationtime>17:06</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>84</Duein>
+    <Late>0</Late>
+    <Exparrival>16:38</Exparrival>
+    <Expdepart>16:39</Expdepart>
+    <Scharrival>16:38</Scharrival>
+    <Schdepart>16:39</Schdepart>
+    <Direction>Northbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>P753 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Maynooth</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>14:40</Origintime>
+    <Destinationtime>15:24</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Departed Pelletstown</Lastlocation>
+    <Duein>11</Duein>
+    <Late>2</Late>
+    <Exparrival>15:26</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>15:24</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E218 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Malahide</Origin>
+    <Destination>Bray</Destination>
+    <Origintime>15:04</Origintime>
+    <Destinationtime>16:21</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Arrived Kilbarrack</Lastlocation>
+    <Duein>15</Duein>
+    <Late>0</Late>
+    <Exparrival>15:29</Exparrival>
+    <Expdepart>15:30</Expdepart>
+    <Scharrival>15:29</Scharrival>
+    <Schdepart>15:30</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>P714 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Drogheda</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>14:45</Origintime>
+    <Destinationtime>15:45</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Departed Rush and Lusk</Lastlocation>
+    <Duein>30</Duein>
+    <Late>0</Late>
+    <Exparrival>15:45</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>15:45</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E219 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Howth</Origin>
+    <Destination>Bray</Destination>
+    <Origintime>15:27</Origintime>
+    <Destinationtime>16:43</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>38</Duein>
+    <Late>0</Late>
+    <Exparrival>15:52</Exparrival>
+    <Expdepart>15:53</Expdepart>
+    <Scharrival>15:52</Scharrival>
+    <Schdepart>15:53</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>P754 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Maynooth</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>15:10</Origintime>
+    <Destinationtime>15:54</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Departed Maynooth</Lastlocation>
+    <Duein>40</Duein>
+    <Late>1</Late>
+    <Exparrival>15:55</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>15:54</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E120 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Malahide</Origin>
+    <Destination>Greystones</Destination>
+    <Origintime>15:42</Origintime>
+    <Destinationtime>17:11</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>54</Duein>
+    <Late>0</Late>
+    <Exparrival>16:08</Exparrival>
+    <Expdepart>16:09</Expdepart>
+    <Scharrival>16:08</Scharrival>
+    <Schdepart>16:09</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>A153 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Belfast</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>14:05</Origintime>
+    <Destinationtime>16:15</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Arrived Dundalk</Lastlocation>
+    <Duein>60</Duein>
+    <Late>0</Late>
+    <Exparrival>16:15</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>16:15</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DD/90</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>A909 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Sligo</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>13:05</Origintime>
+    <Destinationtime>16:13</Destinationtime>
+    <Status>En Route</Status>
+    <Lastlocation>Departed Mullingar</Lastlocation>
+    <Duein>71</Duein>
+    <Late>13</Late>
+    <Exparrival>16:26</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>16:13</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>ICR</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>P755 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Maynooth</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>15:43</Origintime>
+    <Destinationtime>16:27</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>72</Duein>
+    <Late>0</Late>
+    <Exparrival>16:27</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>16:27</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>E221 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Howth</Origin>
+    <Destination>Bray</Destination>
+    <Origintime>16:02</Origintime>
+    <Destinationtime>17:18</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>73</Duein>
+    <Late>0</Late>
+    <Exparrival>16:27</Exparrival>
+    <Expdepart>16:28</Expdepart>
+    <Scharrival>16:27</Scharrival>
+    <Schdepart>16:28</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DART10</Traintype>
+    <Locationtype>S</Locationtype>
+  </objStationData>
+  <objStationData>
+    <Servertime>2026-12-06T15:15:25.117</Servertime>
+    <Traincode>P716 </Traincode>
+    <Stationfullname>Dublin Connolly</Stationfullname>
+    <Stationcode>CNLLY</Stationcode>
+    <Querytime>15:15:25</Querytime>
+    <Traindate>06 Dec 2026</Traindate>
+    <Origin>Drogheda</Origin>
+    <Destination>Dublin Connolly</Destination>
+    <Origintime>15:45</Origintime>
+    <Destinationtime>16:45</Destinationtime>
+    <Status>No Information</Status>
+    <Lastlocation />
+    <Duein>90</Duein>
+    <Late>0</Late>
+    <Exparrival>16:45</Exparrival>
+    <Expdepart>00:00</Expdepart>
+    <Scharrival>16:45</Scharrival>
+    <Schdepart>00:00</Schdepart>
+    <Direction>Southbound</Direction>
+    <Traintype>DMU</Traintype>
+    <Locationtype>D</Locationtype>
+  </objStationData>
+</ArrayOfObjStationData>
