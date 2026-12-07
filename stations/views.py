@@ -14,13 +14,14 @@ from drf_spectacular.types import OpenApiTypes
 from drf_spectacular.utils import OpenApiParameter, extend_schema
 from rest_framework import viewsets
 from rest_framework.decorators import action
+from rest_framework.permissions import AllowAny
 from rest_framework.exceptions import NotFound, ValidationError
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from . import network, rail_api, wikipedia
-from .models import Connection, Station, TrainSnapshot
-from .serializers import ConnectionSerializer, StationSerializer
+from .models import Connection, FavouriteStation, Station, TrainSnapshot
+from .serializers import ConnectionSerializer, FavouriteSerializer, StationSerializer
 from .spatial import ConvexHull, bearing_degrees
 
 # The live API is only asked again after this many seconds
@@ -148,6 +149,34 @@ class StationViewSet(viewsets.ReadOnlyModelViewSet):
             found = {"station": station.name, "photo": wikipedia.pick_station_photo(pages)}
             cache.set(key, found, PHOTO_SECONDS)
         return Response(found)
+
+
+class FavouriteViewSet(viewsets.ModelViewSet):
+    # Create, read, update and delete for favourite stations. There is no
+    # login: the X-Device-Id header says whose favourites they are, and each
+    # browser only ever sees and changes its own.
+    serializer_class = FavouriteSerializer
+    authentication_classes = []
+    permission_classes = [AllowAny]
+
+    def device_id(self):
+        value = self.request.headers.get("X-Device-Id", "").strip()
+        if not 8 <= len(value) <= 64:
+            raise ValidationError({"device": "Send an X-Device-Id header."})
+        return value
+
+    def get_queryset(self):
+        # The API docs page builds this view without a request header
+        if getattr(self, "swagger_fake_view", False):
+            return FavouriteStation.objects.none()
+        return FavouriteStation.objects.filter(device_id=self.device_id()).select_related("station")
+
+    def perform_create(self, serializer):
+        device = self.device_id()
+        station = serializer.validated_data["station"]
+        if FavouriteStation.objects.filter(device_id=device, station=station).exists():
+            raise ValidationError({"station": "This station is already a favourite."})
+        serializer.save(device_id=device)
 
 
 class ConnectionViewSet(viewsets.ReadOnlyModelViewSet):

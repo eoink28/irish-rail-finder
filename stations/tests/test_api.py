@@ -510,3 +510,58 @@ class PageTests(LoadedTestCase):
         schema = self.client.get("/api/schema/")
         self.assertIn(b"/api/delays/track/", schema.content)
         self.assertIn(b"/api/journey/", schema.content)
+
+
+class FavouriteTests(LoadedTestCase):
+    # Two pretend browsers, each with its own id
+    PHONE = {"HTTP_X_DEVICE_ID": "phone-1234"}
+    LAPTOP = {"HTTP_X_DEVICE_ID": "laptop-5678"}
+
+    def add(self, code, note="", device=None):
+        station = self.station(code)
+        return self.client.post(
+            "/api/favourites/",
+            {"station": station.pk, "note": note},
+            content_type="application/json",
+            **(device or self.PHONE),
+        )
+
+    def test_create_and_list(self):
+        response = self.add("BBRGN", "Home")
+        self.assertEqual(response.status_code, 201)
+        self.assertEqual(response.json()["station_name"], "Balbriggan")
+        listed = self.client.get("/api/favourites/", **self.PHONE).json()
+        self.assertEqual([favourite["note"] for favourite in listed], ["Home"])
+
+    def test_each_browser_only_sees_its_own(self):
+        self.add("BBRGN")
+        self.add("SKRES", device=self.LAPTOP)
+        names = [favourite["station_name"] for favourite in self.client.get("/api/favourites/", **self.PHONE).json()]
+        self.assertEqual(names, ["Balbriggan"])
+
+    def test_update_note(self):
+        favourite = self.add("BBRGN").json()
+        response = self.client.patch(
+            f"/api/favourites/{favourite['id']}/", {"note": "Work"}, content_type="application/json", **self.PHONE
+        )
+        self.assertEqual(response.json()["note"], "Work")
+
+    def test_delete(self):
+        favourite = self.add("BBRGN").json()
+        self.assertEqual(self.client.delete(f"/api/favourites/{favourite['id']}/", **self.PHONE).status_code, 204)
+        self.assertEqual(self.client.get("/api/favourites/", **self.PHONE).json(), [])
+
+    def test_another_browser_cannot_change_or_delete_it(self):
+        favourite = self.add("BBRGN").json()
+        url = f"/api/favourites/{favourite['id']}/"
+        self.assertEqual(self.client.delete(url, **self.LAPTOP).status_code, 404)
+        self.assertEqual(
+            self.client.patch(url, {"note": "x"}, content_type="application/json", **self.LAPTOP).status_code, 404
+        )
+
+    def test_same_station_twice_is_rejected(self):
+        self.add("BBRGN")
+        self.assertEqual(self.add("BBRGN").status_code, 400)
+
+    def test_missing_device_id_is_rejected(self):
+        self.assertEqual(self.client.get("/api/favourites/").status_code, 400)

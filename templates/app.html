@@ -67,6 +67,9 @@
 
       <!-- 2. Timetable for one station -->
       <div class="pane" id="pane-timetable" hidden>
+        <h2 class="section-title">Your stations</h2>
+        <ul id="favourite-list" class="favourite-list"></ul>
+
         <label for="timetable-station">Station</label>
         <input id="timetable-station" list="station-names" placeholder="Station name" autocomplete="off">
         <button type="button" id="timetable-go" class="primary">Show next trains</button>
@@ -128,6 +131,14 @@
         <input id="reach-km" type="range" min="10" max="300" step="10" value="100">
         <button type="button" id="reach-go" class="primary">Show stations in reach</button>
         <div id="reach-result" class="result"></div>
+      </div>
+
+      <!-- How to install, opened from the Install button -->
+      <div class="pane about" id="pane-install" hidden>
+        <h2 class="section-title">Install on your phone</h2>
+        <p><strong>iPhone:</strong> open this page in Safari, tap the Share button, then Add to Home Screen.</p>
+        <p><strong>Android:</strong> open the Chrome menu (the three dots), then Install app or Add to home screen.</p>
+        <p>It then opens full screen like an app, and the map and stations still load without a connection.</p>
       </div>
 
       <!-- About, opened from the top bar -->

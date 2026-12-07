@@ -3,7 +3,7 @@
   It keeps the page, the stations and the map tiles so the app still opens
   with a poor connection or none at all.
 */
-const VERSION = "v12";
+const VERSION = "v13";
 const SHELL = "shell-" + VERSION;
 const DATA = "data-" + VERSION;
 const TILES = "tiles-" + VERSION;

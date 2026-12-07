@@ -4,6 +4,7 @@ from rest_framework.routers import DefaultRouter
 
 from .views import (
     ConnectionViewSet,
+    FavouriteViewSet,
     JourneyView,
     LiveTrainsView,
     ReachView,
@@ -15,6 +16,7 @@ from .views import (
 router = DefaultRouter()
 router.register("stations", StationViewSet, basename="station")
 router.register("connections", ConnectionViewSet, basename="connection")
+router.register("favourites", FavouriteViewSet, basename="favourite")
 
 urlpatterns = [
     path("", include(router.urls)),

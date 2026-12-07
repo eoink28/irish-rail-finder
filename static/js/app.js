@@ -44,6 +44,8 @@
     links: null,
     // Station picked on the timetable tab
     timetableStation: null,
+    // This browser's favourite stations, from the API
+    favourites: [],
   };
 
   // One layer group for each thing drawn on the map
@@ -73,6 +75,42 @@
   // Calls the API and returns the JSON. Throws a readable error if it fails.
   async function getJson(path) {
     const response = await fetch(API + path);
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      throw new Error(data.detail || firstError(data) || "Something went wrong.");
+    }
+    return data;
+  }
+
+  // A random id for this browser, kept in local storage. Favourites are
+  // saved against it, so they belong to this phone without needing a login.
+  function deviceId() {
+    if (state.deviceId) return state.deviceId;
+    try {
+      state.deviceId = localStorage.getItem("deviceId");
+    } catch (error) {
+      // Some private browsing modes block local storage
+    }
+    if (!state.deviceId) {
+      state.deviceId = crypto.randomUUID();
+      try {
+        localStorage.setItem("deviceId", state.deviceId);
+      } catch (error) {
+        // The id then only lasts until the page is closed
+      }
+    }
+    return state.deviceId;
+  }
+
+  // Sends a request to the favourites API with this browser's id
+  async function sendJson(path, method, body) {
+    const response = await fetch(API + path, {
+      method: method,
+      headers: { "Content-Type": "application/json", "X-Device-Id": deviceId() },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    // A delete sends nothing back
+    if (response.status === 204) return null;
     const data = await response.json().catch(() => ({}));
     if (!response.ok) {
       throw new Error(data.detail || firstError(data) || "Something went wrong.");
@@ -137,7 +175,8 @@
   // Map setup
 
   function setUpMap() {
-    map = L.map("map", { zoomControl: true }).setView([53.4, -7.9], 7);
+    // Fits the whole island in the map, whatever the screen size
+    map = L.map("map", { zoomControl: true }).fitBounds([[51.4, -10.5], [55.4, -5.9]]);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18,
       attribution: '&copy; OpenStreetMap contributors, train data from <a href="https://www.irishrail.ie" target="_blank" rel="noopener">Irish Rail</a>',
@@ -257,6 +296,8 @@
       '<button type="button" data-action="from" data-name="' + name + '">From here</button>' +
       '<button type="button" data-action="to" data-name="' + name + '">To here</button>' +
       '<button type="button" data-action="reach" data-name="' + name + '">Reach</button>' +
+      '<button type="button" data-action="favourite" data-id="' + properties.id + '">' +
+      (favouriteFor(properties.id) ? "Saved" : "Save") + "</button>" +
       "</div></div></div>"
     );
   }
@@ -381,6 +422,11 @@
     }
     const button = event.target.closest("[data-action]");
     if (!button) return;
+    // Saving keeps the popup open, so the button can change to Saved
+    if (button.dataset.action === "favourite") {
+      toggleFavourite(Number(button.dataset.id), button);
+      return;
+    }
     const name = button.dataset.name;
     if (button.dataset.action === "from") {
       $("journey-from").value = name;
@@ -880,20 +926,122 @@
       '<div class="board">' + board + "</div>";
   }
 
+  // Favourite stations: create, read, update and delete through the API
+
+  async function loadFavourites() {
+    try {
+      state.favourites = await sendJson("/favourites/", "GET");
+    } catch (error) {
+      state.favourites = [];
+    }
+    listFavourites();
+  }
+
+  function favouriteFor(stationId) {
+    return state.favourites.find((favourite) => favourite.station === stationId) || null;
+  }
+
+  function favouriteRow(favourite) {
+    let note = '<span class="muted">No note</span>';
+    if (favourite.note) note = esc(favourite.note);
+    return (
+      '<li data-favourite="' + favourite.id + '">' +
+      '<button type="button" class="fav-name" data-fav-action="open">' + esc(favourite.station_name) + "</button>" +
+      '<span class="fav-note">' + note + "</span>" +
+      '<span class="fav-buttons">' +
+      '<button type="button" data-fav-action="edit">Edit note</button>' +
+      '<button type="button" data-fav-action="remove">Remove</button>' +
+      "</span></li>"
+    );
+  }
+
+  function listFavourites() {
+    if (!state.favourites.length) {
+      $("favourite-list").innerHTML = '<li class="empty">Open a station on the map and tap Save to keep it here.</li>';
+      return;
+    }
+    $("favourite-list").innerHTML = state.favourites.map(favouriteRow).join("");
+  }
+
+  // The Save button in a station popup adds or removes that station
+  async function toggleFavourite(stationId, button) {
+    const existing = favouriteFor(stationId);
+    try {
+      if (existing) {
+        await sendJson("/favourites/" + existing.id + "/", "DELETE");
+      } else {
+        await sendJson("/favourites/", "POST", { station: stationId, note: "" });
+      }
+      await loadFavourites();
+      button.textContent = favouriteFor(stationId) ? "Saved" : "Save";
+    } catch (error) {
+      showStatus(error.message);
+    }
+  }
+
+  // Turns the note into a text box, and the Edit button into a Save button
+  function startEditingNote(row, favourite, button) {
+    const box = document.createElement("input");
+    box.type = "text";
+    box.maxLength = 200;
+    box.value = favourite.note;
+    box.placeholder = "For example, home or work";
+    row.querySelector(".fav-note").replaceChildren(box);
+    button.textContent = "Save note";
+    button.dataset.favAction = "save";
+    box.focus();
+  }
+
+  // Clicks in the favourites list: open the timetable, edit the note or remove
+  async function handleFavourites(event) {
+    const button = event.target.closest("[data-fav-action]");
+    if (!button) return;
+    const row = button.closest("[data-favourite]");
+    const favourite = state.favourites.find((item) => item.id === Number(row.dataset.favourite));
+    const action = button.dataset.favAction;
+    try {
+      if (action === "open") {
+        $("timetable-station").value = favourite.station_name;
+        showTimetable();
+      } else if (action === "edit") {
+        startEditingNote(row, favourite, button);
+      } else if (action === "save") {
+        const note = row.querySelector("input").value;
+        await sendJson("/favourites/" + favourite.id + "/", "PATCH", { note: note });
+        await loadFavourites();
+      } else if (action === "remove") {
+        await sendJson("/favourites/" + favourite.id + "/", "DELETE");
+        await loadFavourites();
+      }
+    } catch (error) {
+      showStatus(error.message);
+    }
+  }
+
   // Installing the app and working offline
 
   function setUpInstall() {
     let promptEvent = null;
+    // Opened from the home screen already, so there is nothing to install
+    const installed = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+    $("install-btn").hidden = installed;
+
     window.addEventListener("beforeinstallprompt", (event) => {
       event.preventDefault();
       promptEvent = event;
-      $("install-btn").hidden = false;
     });
+    // Chrome can show its own install prompt. Other browsers, such as
+    // Safari on an iPhone, get the steps to do it by hand.
     $("install-btn").addEventListener("click", async () => {
-      if (!promptEvent) return;
-      promptEvent.prompt();
-      await promptEvent.userChoice;
-      promptEvent = null;
+      if (promptEvent) {
+        promptEvent.prompt();
+        await promptEvent.userChoice;
+        promptEvent = null;
+      } else {
+        openTab("install");
+      }
+    });
+    window.addEventListener("appinstalled", () => {
       $("install-btn").hidden = true;
     });
 
@@ -924,6 +1072,7 @@
     $("heat-type").addEventListener("change", loadDelays);
     $("heat-list").addEventListener("click", zoomToWorst);
     $("timetable-go").addEventListener("click", showTimetable);
+    $("favourite-list").addEventListener("click", handleFavourites);
     $("about-btn").addEventListener("click", () => openTab("about"));
     $("journey-go").addEventListener("click", planJourney);
     $("reach-go").addEventListener("click", showReach);
@@ -964,7 +1113,7 @@
     setUpEvents();
     setUpInstall();
     try {
-      await Promise.all([loadStations(), loadLinks()]);
+      await Promise.all([loadStations(), loadLinks(), loadFavourites()]);
     } catch (error) {
       showStatus("Could not load the stations.");
     }

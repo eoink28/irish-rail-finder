@@ -144,9 +144,11 @@ button {
 }
 
 .install {
+  flex: 0 0 auto;
   border: 1px solid rgba(255, 255, 255, 0.7);
-  background: transparent;
-  color: #fff;
+  background: #fff;
+  color: var(--rail);
+  font-weight: 700;
   border-radius: 6px;
   padding: 0.25rem 0.6rem;
   font-size: 0.85rem;
@@ -739,6 +741,74 @@ input[type="range"] {
   color: var(--muted);
 }
 
+/* Favourite stations, at the top of the timetable tab */
+
+.section-title {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.favourite-list {
+  margin: 0 0 1.2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.favourite-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 0.6rem;
+  align-items: center;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.favourite-list .empty {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.fav-name {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 700;
+  color: var(--rail);
+  text-align: left;
+}
+
+.fav-note {
+  grid-column: 1 / 2;
+  font-size: 0.85rem;
+}
+
+.fav-note input {
+  padding: 0.35rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+.fav-buttons {
+  grid-row: 1 / 3;
+  grid-column: 2;
+  display: flex;
+  gap: 0.3rem;
+}
+
+.fav-buttons button {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.muted {
+  color: var(--muted);
+}
+
 /* Timetable tab */
 
 .timetable-title {
@@ -1027,6 +1097,7 @@ input[type="range"] {
 
 .station-card .actions button:hover {
   background: var(--rail);
+  color: #fff;
 }
 
 /* Train markers on the map */
@@ -1047,10 +1118,24 @@ input[type="range"] {
     height: 96px;
   }
 
+  /* The key takes up too much of a small map, so phones leave it out */
   .map-key {
-    flex-direction: row;
-    gap: 0.6rem;
-    font-size: 0.72rem;
+    display: none;
+  }
+
+  /* Smaller top bar so the title, status and both buttons fit on one line */
+  .brand {
+    font-size: 1rem;
+  }
+
+  .status {
+    font-size: 0.75rem;
+  }
+
+  .install,
+  .topbar-link {
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
   }
 }
 

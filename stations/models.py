@@ -72,3 +72,21 @@ class TrainSnapshot(models.Model):
 
     def __str__(self):
         return f"{self.train_code} at {self.captured_at:%H:%M}"
+
+
+class FavouriteStation(models.Model):
+    # There are no user accounts. Each browser makes a random id the first
+    # time it opens the app, and its favourites are saved against that id.
+    device_id = models.CharField(max_length=64, db_index=True)
+    station = models.ForeignKey(Station, on_delete=models.CASCADE, related_name="favourites")
+    note = models.CharField(max_length=200, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["station__name"]
+        constraints = [
+            models.UniqueConstraint(fields=["device_id", "station"], name="one_favourite_per_station"),
+        ]
+
+    def __str__(self):
+        return self.station.name
