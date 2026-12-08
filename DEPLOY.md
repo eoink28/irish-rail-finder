@@ -16,7 +16,7 @@ In the Azure portal, go to **Virtual machines**, then **Create**, then **Azure v
 
 - **Resource group:** create a new one, for example `irish-rail-finder`
 - **Virtual machine name:** `irish-rail-finder`
-- **Region:** Sweden Central
+- **Region:** Belgium Central (the Azure for Students policy only allows a few regions, and this one had the size free)
 - **Image:** Ubuntu Server 24.04 LTS
 - **Size:** Standard_B2ls_v2 (2 CPUs, 4 GB memory)
 - **Authentication:** SSH public key. Let Azure make a new key pair and download the `.pem` file when it asks. Keep it safe, it can't be downloaded again.
@@ -32,9 +32,9 @@ The https certificate needs a name, not just an IP address.
 
 1. Open the VM's **Overview** page.
 2. Next to **DNS name**, click **Not configured**.
-3. Enter a label, for example `irishrailfinder`, and save.
+3. Enter a label, for example `irishrail`, and save.
 
-The address is now something like `irishrailfinder.swedencentral.cloudapp.azure.com`. This guide calls it `YOUR_ADDRESS`.
+The address is now something like `irishrail.belgiumcentral.cloudapp.azure.com`. This guide calls it `YOUR_ADDRESS`.
 
 
 ## 3. Connect to it
@@ -69,7 +69,7 @@ docker run --rm hello-world
 ## 5. Get the code
 
 ```
-git clone https://github.com/YOUR_GITHUB_NAME/irish-rail-finder.git
+git clone https://github.com/eoink28/irish-rail-finder.git
 cd irish-rail-finder
 ```
 
